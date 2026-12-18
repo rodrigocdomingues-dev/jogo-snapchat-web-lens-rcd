@@ -96,9 +96,23 @@ easylens lens push --conversation ID     # teste no celular, sem publicar
 easylens lens publish --conversation ID --name "Nome" --wait --json   # só com ok
 ```
 
+Dicas do CLI (observadas em uso, podem mudar):
+- `lens publish --wait` pode estourar o tempo ou devolver erro 503 mesmo com a publicação
+  em andamento. Não repita: confira com `easylens lens status ID` (processing > live) ou
+  `easylens lens list --json`.
+- `lens upload` às vezes volta sem resposta mas cria o rascunho: pegue o `conversation_id`
+  em `lens list --json`.
+- Publicar pelo CLI vai para a conta pessoal (pasta "Lens Studio"), não para as
+  organizações e pastas criadas pelo site.
+- `--payouts` pode exigir verificação de telefone. Nesse caso publique sem a opção e ligue
+  o programa pelo site depois.
+
 ### 6. Monetização (opcional)
 Só se a pessoa quiser. No site: abrir a lente publicada > Lens Creator Rewards > ligar o
 programa > Save Changes > confirmar. Pelo CLI há `--payouts` e `easylens payouts status`.
+A opção só liga depois que a lente está Published, e ligar costuma mandá-la de volta para
+análise (em nosso uso voltou a Published no mesmo dia). Para conferir, a página da lente
+mostra "Enrolled in Top Performer Payouts" quando está ligado.
 Termos, formulários com dados pessoais e inscrições que tornem a lente exclusiva são
 decisão dela. Não prometa ganhos: participar do programa não garante pagamento.
 
