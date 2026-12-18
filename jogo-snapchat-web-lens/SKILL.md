@@ -80,7 +80,7 @@ centro; ajuste com `--recorte esquerda,topo,direita,baixo`.
 
 ### 5. Publicar
 Enviar para o celular e publicar são pedidos diferentes. **Só publique com o ok da pessoa**:
-a lente fica pública no perfil dela. Login, senha e aceite de termos são sempre dela.
+a lente fica pública no perfil dela. O login e o aceite de termos são sempre dela.
 
 Pelo site (https://my-lenses.snapchat.com):
 1. Web Lenses > Submit a new Web Lens > escolher a pasta.
